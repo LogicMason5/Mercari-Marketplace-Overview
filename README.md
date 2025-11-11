@@ -36,7 +36,7 @@ Mercari offers a modern, mobile-friendly marketplace bridging buyers and sellers
 ---
 
 ## Author  
-Erik Jonnason — Full-stack & AI/Blockchain Engineer
+Logic Mason — Full-stack & AI/Blockchain Engineer
 
 ## License  
 [Specify your preferred license here, e.g., MIT License]
